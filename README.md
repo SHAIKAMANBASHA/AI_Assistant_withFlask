@@ -63,10 +63,5 @@ python main.py
 
 Open http://127.0.0.1:5000 in your browser. You need internet access, a configured OpenAI API account and a compatible model. The code currently specifies gpt-5.4; model access and parameter compatibility may vary.
 
-## Limitations
 
-This is a development prototype, not a production service. The debug server is for local use only. No authentication, persistent chat history, rate limiting or comprehensive API error handling is implemented. Submitted text is sent to the OpenAI API, so avoid private or sensitive information. API calls may incur charges. Live API functionality has not been tested as part of this import.
 
-## Attribution
-
-Original project: [shradha-khapra/AI_Assistant_withFlask](https://github.com/shradha-khapra/AI_Assistant_withFlask), by Shradha Khapra. This standalone repository is maintained by [SHAIKAMANBASHA](https://github.com/SHAIKAMANBASHA); the application source is based on the original project. No new license is granted by this README.
